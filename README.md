@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Abdalqader 👋
 
-<!--
-**Qadoory123/Qadoory123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student  
+💻 Focused on C++ and Software Development  
 
-Here are some ideas to get you started:
+## Skills
+- C++
+- Data Structures
+- Object-Oriented Programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Student Management System (C++) *(coming soon)*
+
+## Goals
+- Improve problem-solving skills
+- Build real-world C++ applications
