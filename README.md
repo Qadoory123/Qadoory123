@@ -69,9 +69,3 @@ More of my work, including React apps, backend projects and a sorting algorithms
 - Artificial Intelligence for Sustainability and Innovation, Universitat Politècnica de València
 - Basic Electronics, BITS Pilani
 
-## GitHub analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Qadoory123&show_icons=true&theme=default" alt="Abdalqader's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Qadoory123&layout=compact&theme=default" alt="Most used languages" />
-</p>
