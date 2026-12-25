@@ -47,6 +47,8 @@ Also: Vite, React Router, Context API, responsive design, REST APIs, data struct
 
 ## Projects and research
 
+**[RAG Document Assistant](https://github.com/Qadoory123/rag-document-assistant)** answers questions from a document corpus with cited passages, using TF-IDF retrieval and a hand-coded agent loop with tools. It was evaluated on a labelled question set, reaching Hit@5 of 86.7% and MRR of 0.711, with citations on every answer. Live demo: [rag-document-assistant-uyuv.onrender.com](https://rag-document-assistant-uyuv.onrender.com).
+
 **[TaskFlow](https://github.com/Qadoory123/aurak-internship-web-development/tree/main/taskflow-frontend)** is a full-stack project and task management app with a React frontend and a Node.js and Express REST API, full CRUD for projects and tasks, cascading deletes, form validation and a light and dark theme. Live app: [taskflow-qadoory.vercel.app](https://taskflow-qadoory.vercel.app). The frontend is deployed on Vercel and the backend API on Render.
 
 **Transformer research:** predictive modelling of student movement patterns and resource demand on campus, using Transformer models and temporal analysis, including data collection, preprocessing and feature engineering.
