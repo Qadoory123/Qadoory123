@@ -23,7 +23,7 @@ I am open to paid remote part-time and internship roles alongside my studies, in
 ## What I work on
 
 - **Software and backend development:** full-stack web apps, REST APIs, validation and error handling with React, Node.js and Express
-- **AI/ML:** Transformer models and predictive modelling research
+- **AI/ML:** sequence modelling, retrieval and predictive modelling, including a published paper in Technologies (MDPI, 2026)
 - **Cybersecurity:** network security fundamentals, firewalls, VPNs and threat detection
 - **Computer engineering foundations:** data structures, algorithms, logic design, CMOS and VLSI basics
 - **QA and leadership:** quality assurance for student programmes, team coordination, event planning and strategic planning
@@ -51,7 +51,7 @@ Also: Vite, React Router, Context API, responsive design, REST APIs, data struct
 
 **[TaskFlow](https://github.com/Qadoory123/aurak-internship-web-development/tree/main/taskflow-frontend)** is a full-stack project and task management app with a React frontend and a Node.js and Express REST API, full CRUD for projects and tasks, cascading deletes, form validation and a light and dark theme. Live app: [taskflow-qadoory.vercel.app](https://taskflow-qadoory.vercel.app). The frontend is deployed on Vercel and the backend API on Render.
 
-**Transformer research:** predictive modelling of student movement patterns and resource demand on campus, using Transformer models and temporal analysis, including data collection, preprocessing and feature engineering.
+**[Published paper: Time-Aware Sequence Modeling of Student Activities](https://doi.org/10.3390/technologies14080463)** in Technologies (MDPI, 2026). Hybrid TSEM model combining activity text, temporal context and Markov transitions for next-event prediction from 2.49 million campus activity events. Temporal split accuracy 83.1%, Macro-F1 0.643, calibration error 0.016, with EdNet validation.
 
 More of my work, including React apps, backend projects and a sorting algorithms benchmark, is in [aurak-internship-web-development](https://github.com/Qadoory123/aurak-internship-web-development).
 
