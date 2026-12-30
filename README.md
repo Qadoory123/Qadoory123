@@ -53,6 +53,8 @@ Also: Vite, React Router, Context API, responsive design, REST APIs, data struct
 
 **[Published paper: Time-Aware Sequence Modeling of Student Activities](https://doi.org/10.3390/technologies14080463)** in Technologies (MDPI, 2026). Hybrid TSEM model combining activity text, temporal context and Markov transitions for next-event prediction from 2.49 million campus activity events. Temporal split accuracy 83.1%, Macro-F1 0.643, calibration error 0.016, with EdNet validation.
 
+ORCID: [https://orcid.org/0009-0000-0953-1148](https://orcid.org/0009-0000-0953-1148)
+
 More of my work, including React apps, backend projects and a sorting algorithms benchmark, is in [aurak-internship-web-development](https://github.com/Qadoory123/aurak-internship-web-development).
 
 ## Experience and leadership
